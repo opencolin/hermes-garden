@@ -1,0 +1,250 @@
+{
+  "url": "https://hermes-agent.nousresearch.com/",
+  "title": "Hermes Agent — The Agent That Grows With You | Nous Research",
+  "cssVars": {
+    "--background": "#170d02",
+    "--background-base": "#170d02",
+    "--background-alpha": "1",
+    "--midground": "#ffac02",
+    "--midground-base": "#ffac02",
+    "--midground-alpha": "1",
+    "--foreground": "#fff",
+    "--foreground-base": "#fff",
+    "--foreground-alpha": "1",
+    "--font-sans": "\"sansFont\", \"sansFont Fallback\"",
+    "--font-mono": "\"monoFont\", \"monoFont Fallback\"",
+    "--font-rules-compressed": "\"rulesCompressed\", \"rulesCompressed Fallback\"",
+    "--font-rules-expanded": "\"rulesExpanded\", \"rulesExpanded Fallback\"",
+    "--font-mondwest": "\"mondwestFont\", \"mondwestFont Fallback\"",
+    "--vsq": "calc(.5vw + .5vh)",
+    "--_t": "clamp(0%, (.5 - var(--foreground-alpha,1)) * 99900%, 100%)",
+    "--arc-c0": "var(--foreground)",
+    "--arc-c1": "var(--midground)",
+    "--arc-c2": "var(--background)",
+    "--arc-angle": "160deg",
+    "--arc-width": "1.25px",
+    "--arc-inset": "-2px",
+    "--arc-duration": "2.23s",
+    "--arc-gradient": "linear-gradient(var(--arc-angle), transparent 0%, var(--arc-c0) 15%, var(--arc-c1) 20%, var(--arc-c2) 25%, transparent 35%, transparent 40%, var(--arc-c0) 55%, var(--arc-c1) 60%, var(--arc-c2) 65%, transparent 75%, transparent 80%, var(--arc-c0) 95%, var(--arc-c1) 100%)",
+    "--font-sigurd": "\"sigurdFont\", \"sigurdFont Fallback\"",
+    "--sxs": "6"
+  },
+  "fonts": [
+    {
+      "v": "mondwestFont, \"mondwestFont Fallback\"",
+      "n": 134
+    },
+    {
+      "v": "\"Courier New\", monoFont, \"monoFont Fallback\", monospace",
+      "n": 10
+    },
+    {
+      "v": "sansFont, \"sansFont Fallback\"",
+      "n": 4
+    },
+    {
+      "v": "rulesExpanded, \"rulesExpanded Fallback\"",
+      "n": 4
+    },
+    {
+      "v": "\"Courier Prime\", monospace",
+      "n": 2
+    }
+  ],
+  "textColors": [
+    {
+      "v": "color(srgb 1 0.67451 0.00784314)",
+      "n": 146
+    },
+    {
+      "v": "color(srgb 1 0.67451 0.00784314 / 0.8)",
+      "n": 4
+    },
+    {
+      "v": "color(srgb 0.0901961 0.0509804 0.00784314)",
+      "n": 2
+    },
+    {
+      "v": "color(srgb 1 0.67451 0.00784314 / 0.65)",
+      "n": 1
+    },
+    {
+      "v": "rgb(255, 39, 2)",
+      "n": 1
+    }
+  ],
+  "bgColors": [
+    {
+      "v": "color(srgb 1 0.67451 0.00784314)",
+      "n": 12
+    },
+    {
+      "v": "color(srgb 0.0901961 0.0509804 0.00784314)",
+      "n": 2
+    },
+    {
+      "v": "oklab(0.169289 0.0085368 0.0286869 / 0.4)",
+      "n": 2
+    },
+    {
+      "v": "color(srgb 1 1 1)",
+      "n": 1
+    },
+    {
+      "v": "oklab(0.805203 0.0462314 0.163789 / 0.6)",
+      "n": 1
+    },
+    {
+      "v": "oklab(0.805203 0.0462314 0.163789 / 0.3)",
+      "n": 1
+    }
+  ],
+  "typeScale": [
+    {
+      "v": "span:14px/21px w400 lsnormal",
+      "n": 12
+    },
+    {
+      "v": "a:14px/21px w400 lsnormal",
+      "n": 8
+    },
+    {
+      "v": "p:14.875px/24.1719px w400 lsnormal",
+      "n": 6
+    },
+    {
+      "v": "button:10.5px/14px w400 ls1.05px",
+      "n": 4
+    },
+    {
+      "v": "span:10.5px/17.85px w400 lsnormal",
+      "n": 4
+    },
+    {
+      "v": "span:14.875px/22.3125px w400 ls2.625px",
+      "n": 3
+    },
+    {
+      "v": "h2:36.75px/36.75px w700 ls0.735px",
+      "n": 2
+    },
+    {
+      "v": "span:14.875px/22.3125px w700 ls2.625px",
+      "n": 2
+    },
+    {
+      "v": "button:14px/21px w400 lsnormal",
+      "n": 1
+    },
+    {
+      "v": "span:31.5px/35px w700 lsnormal",
+      "n": 1
+    },
+    {
+      "v": "p:15.75px/25.5938px w400 lsnormal",
+      "n": 1
+    },
+    {
+      "v": "span:10.5px/14px w400 ls1.05px",
+      "n": 1
+    },
+    {
+      "v": "button:13.125px/19.6875px w400 ls2.625px",
+      "n": 1
+    }
+  ],
+  "weights": [
+    {
+      "v": "400",
+      "n": 146
+    },
+    {
+      "v": "700",
+      "n": 8
+    }
+  ],
+  "radii": [
+    {
+      "v": "3.35544e+07px",
+      "n": 3
+    }
+  ],
+  "shadows": [],
+  "transitions": [
+    {
+      "v": "all",
+      "n": 133
+    },
+    {
+      "v": "opacity 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+      "n": 9
+    },
+    {
+      "v": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "n": 4
+    },
+    {
+      "v": "transform 0.2s cubic-bezier(0, 0, 0.2, 1), translate 0.2s cubic-bezier(0, 0, 0.2, 1), scale 0.2s cubic-bezier(0, 0, 0.2, 1), rotate 0.2s cubic-bezier(0, 0, 0.2, 1)",
+      "n": 2
+    },
+    {
+      "v": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "n": 2
+    },
+    {
+      "v": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      "n": 2
+    },
+    {
+      "v": "opacity 0.2s cubic-bezier(0, 0, 0.2, 1)",
+      "n": 1
+    },
+    {
+      "v": "transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), translate 0.3s cubic-bezier(0.4, 0, 0.2, 1), scale 0.3s cubic-bezier(0.4, 0, 0.2, 1), rotate 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      "n": 1
+    }
+  ],
+  "keyframes": [
+    "fade-out",
+    "fade-in",
+    "slide-down",
+    "slide-up",
+    "blink",
+    "spin-slow",
+    "march",
+    "toast-in",
+    "toast-out",
+    "gradient-stroke",
+    "pulse",
+    "enter",
+    "exit"
+  ],
+  "loadedFonts": [
+    "sansFont 400 normal",
+    "sansFont 700 normal",
+    "sansFont Fallback normal normal",
+    "monoFont 400 normal",
+    "monoFont 400 italic",
+    "monoFont 700 normal",
+    "monoFont 700 italic",
+    "monoFont Fallback normal normal",
+    "rulesCompressed 400 normal",
+    "rulesCompressed 600 normal",
+    "rulesCompressed Fallback normal normal",
+    "rulesExpanded 400 normal",
+    "rulesExpanded 700 normal",
+    "rulesExpanded Fallback normal normal",
+    "mondwestFont 400 normal",
+    "mondwestFont Fallback normal normal",
+    "sigurdFont 300 900 normal",
+    "sigurdFont Fallback normal normal"
+  ],
+  "canvasCount": 0,
+  "videoCount": 0,
+  "svgCount": 4,
+  "webglHint": false,
+  "headings": [
+    "H2: HermesAgent",
+    "H2: HermesAgent"
+  ]
+}

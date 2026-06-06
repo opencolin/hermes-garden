@@ -1,0 +1,761 @@
+{
+  "url": "https://hermes-agent.nousresearch.com/docs/skills",
+  "title": "Skills Hub | Hermes Agent",
+  "cssVars": {
+    "--ifm-button-color": "var(--ifm-button-border-color)",
+    "--ifm-navbar-link-hover-color": "var(--ifm-color-white)",
+    "--ifm-color-emphasis-500": "var(--ifm-color-gray-500)",
+    "--ifm-color-scheme": "dark",
+    "--ifm-dark-value": "10%",
+    "--ifm-darker-value": "15%",
+    "--ifm-darkest-value": "30%",
+    "--ifm-light-value": "15%",
+    "--ifm-lighter-value": "30%",
+    "--ifm-lightest-value": "50%",
+    "--ifm-contrast-background-value": "90%",
+    "--ifm-contrast-foreground-value": "70%",
+    "--ifm-contrast-background-dark-value": "70%",
+    "--ifm-contrast-foreground-dark-value": "90%",
+    "--ifm-color-primary": "gold",
+    "--ifm-color-secondary": "#ebedf0",
+    "--ifm-color-success": "#00a400",
+    "--ifm-color-info": "#54c7ec",
+    "--ifm-color-warning": "#ffba00",
+    "--ifm-color-danger": "#fa383e",
+    "--ifm-color-primary-dark": "#e6c200",
+    "--ifm-color-primary-darker": "#d9b700",
+    "--ifm-color-primary-darkest": "#b39600",
+    "--ifm-color-primary-light": "#fd3",
+    "--ifm-color-primary-lighter": "#ffe14d",
+    "--ifm-color-primary-lightest": "#ffeb80",
+    "--ifm-color-primary-contrast-background": "#102445",
+    "--ifm-color-primary-contrast-foreground": "#ebf2fc",
+    "--ifm-color-secondary-dark": "#d4d5d8",
+    "--ifm-color-secondary-darker": "#c8c9cc",
+    "--ifm-color-secondary-darkest": "#a4a6a8",
+    "--ifm-color-secondary-light": "#eef0f2",
+    "--ifm-color-secondary-lighter": "#f1f2f5",
+    "--ifm-color-secondary-lightest": "#f5f6f8",
+    "--ifm-color-secondary-contrast-background": "#474748",
+    "--ifm-color-secondary-contrast-foreground": "#fdfdfe",
+    "--ifm-color-success-dark": "#009400",
+    "--ifm-color-success-darker": "#008b00",
+    "--ifm-color-success-darkest": "#007300",
+    "--ifm-color-success-light": "#26b226",
+    "--ifm-color-success-lighter": "#4dbf4d",
+    "--ifm-color-success-lightest": "#80d280",
+    "--ifm-color-success-contrast-background": "#003100",
+    "--ifm-color-success-contrast-foreground": "#e6f6e6",
+    "--ifm-color-info-dark": "#4cb3d4",
+    "--ifm-color-info-darker": "#47a9c9",
+    "--ifm-color-info-darkest": "#3b8ba5",
+    "--ifm-color-info-light": "#6ecfef",
+    "--ifm-color-info-lighter": "#87d8f2",
+    "--ifm-color-info-lightest": "#aae3f6",
+    "--ifm-color-info-contrast-background": "#193c47",
+    "--ifm-color-info-contrast-foreground": "#eef9fd",
+    "--ifm-color-warning-dark": "#e6a700",
+    "--ifm-color-warning-darker": "#d99e00",
+    "--ifm-color-warning-darkest": "#b38200",
+    "--ifm-color-warning-light": "#ffc426",
+    "--ifm-color-warning-lighter": "#ffcf4d",
+    "--ifm-color-warning-lightest": "#ffdd80",
+    "--ifm-color-warning-contrast-background": "#4d3800",
+    "--ifm-color-warning-contrast-foreground": "#fff8e6",
+    "--ifm-color-danger-dark": "#e13238",
+    "--ifm-color-danger-darker": "#d53035",
+    "--ifm-color-danger-darkest": "#af272b",
+    "--ifm-color-danger-light": "#fb565b",
+    "--ifm-color-danger-lighter": "#fb7478",
+    "--ifm-color-danger-lightest": "#fd9c9f",
+    "--ifm-color-danger-contrast-background": "#4b1113",
+    "--ifm-color-danger-contrast-foreground": "#ffebec",
+    "--ifm-color-white": "#fff",
+    "--ifm-color-black": "#000",
+    "--ifm-color-gray-0": "var(--ifm-color-white)",
+    "--ifm-color-gray-100": "#f5f6f7",
+    "--ifm-color-gray-200": "#ebedf0",
+    "--ifm-color-gray-300": "#dadde1",
+    "--ifm-color-gray-400": "#ccd0d5",
+    "--ifm-color-gray-500": "#bec3c9",
+    "--ifm-color-gray-600": "#8d949e",
+    "--ifm-color-gray-700": "#606770",
+    "--ifm-color-gray-800": "#444950",
+    "--ifm-color-gray-900": "#1c1e21",
+    "--ifm-color-gray-1000": "var(--ifm-color-black)",
+    "--ifm-color-emphasis-0": "var(--ifm-color-gray-1000)",
+    "--ifm-color-emphasis-100": "#14142a",
+    "--ifm-color-emphasis-200": "#1a1a30",
+    "--ifm-color-emphasis-300": "var(--ifm-color-gray-700)",
+    "--ifm-color-emphasis-400": "var(--ifm-color-gray-600)",
+    "--ifm-color-emphasis-600": "var(--ifm-color-gray-400)",
+    "--ifm-color-emphasis-700": "var(--ifm-color-gray-300)",
+    "--ifm-color-emphasis-800": "var(--ifm-color-gray-200)",
+    "--ifm-color-emphasis-900": "var(--ifm-color-gray-100)",
+    "--ifm-color-emphasis-1000": "var(--ifm-color-gray-0)",
+    "--ifm-color-content": "#e3e3e3",
+    "--ifm-color-content-inverse": "var(--ifm-color-emphasis-0)",
+    "--ifm-color-content-secondary": "#fff",
+    "--ifm-background-color": "#07070d",
+    "--ifm-background-surface-color": "#0f0f18",
+    "--ifm-global-border-width": "1px",
+    "--ifm-global-radius": "0.4rem",
+    "--ifm-hover-overlay": "#ffffff0d",
+    "--ifm-font-color-base": "#e8e4dc",
+    "--ifm-font-color-base-inverse": "var(--ifm-color-content-inverse)",
+    "--ifm-font-color-secondary": "#9a968e",
+    "--ifm-font-family-base": "\"Inter\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif",
+    "--ifm-font-family-monospace": "\"JetBrains Mono\",\"Fira Code\",\"Cascadia Code\",monospace",
+    "--ifm-font-size-base": "100%",
+    "--ifm-font-weight-light": "300",
+    "--ifm-font-weight-normal": "400",
+    "--ifm-font-weight-semibold": "500",
+    "--ifm-font-weight-bold": "700",
+    "--ifm-font-weight-base": "var(--ifm-font-weight-normal)",
+    "--ifm-line-height-base": "1.65",
+    "--ifm-global-spacing": "1rem",
+    "--ifm-spacing-vertical": "var(--ifm-global-spacing)",
+    "--ifm-spacing-horizontal": "var(--ifm-global-spacing)",
+    "--ifm-transition-fast": "200ms",
+    "--ifm-transition-slow": "400ms",
+    "--ifm-transition-timing-default": "cubic-bezier(0.08,0.52,0.52,1)",
+    "--ifm-global-shadow-lw": "0 1px 2px 0 #0000001a",
+    "--ifm-global-shadow-md": "0 5px 40px #0003",
+    "--ifm-global-shadow-tl": "0 12px 28px 0 #0003,0 2px 4px 0 #0000001a",
+    "--ifm-z-index-dropdown": "100",
+    "--ifm-z-index-fixed": "200",
+    "--ifm-z-index-overlay": "400",
+    "--ifm-container-width": "1140px",
+    "--ifm-container-width-xl": "1320px",
+    "--ifm-code-background": "#0f0f18",
+    "--ifm-code-border-radius": "var(--ifm-global-radius)",
+    "--ifm-code-padding-horizontal": "0.1rem",
+    "--ifm-code-padding-vertical": "0.1rem",
+    "--ifm-pre-background": "var(--prism-background-color)",
+    "--ifm-pre-border-radius": "var(--ifm-code-border-radius)",
+    "--ifm-pre-color": "inherit",
+    "--ifm-pre-line-height": "1.45",
+    "--ifm-pre-padding": "1rem",
+    "--ifm-heading-color": "inherit",
+    "--ifm-heading-margin-top": "0",
+    "--ifm-heading-margin-bottom": "var(--ifm-spacing-vertical)",
+    "--ifm-heading-font-family": "var(--ifm-font-family-base)",
+    "--ifm-heading-font-weight": "600",
+    "--ifm-heading-line-height": "1.25",
+    "--ifm-h1-font-size": "3rem",
+    "--ifm-h2-font-size": "2rem",
+    "--ifm-h3-font-size": "1.5rem",
+    "--ifm-h4-font-size": "1rem",
+    "--ifm-h5-font-size": "0.875rem",
+    "--ifm-h6-font-size": "0.85rem",
+    "--ifm-image-alignment-padding": "1.25rem",
+    "--ifm-leading-desktop": "1.25",
+    "--ifm-leading": "calc(var(--ifm-leading-desktop)*1rem)",
+    "--ifm-list-left-padding": "2rem",
+    "--ifm-list-margin": "1rem",
+    "--ifm-list-item-margin": "0.25rem",
+    "--ifm-list-paragraph-margin": "1rem",
+    "--ifm-table-cell-padding": "0.75rem",
+    "--ifm-table-background": "#0000",
+    "--ifm-table-stripe-background": "#ffffff12",
+    "--ifm-table-border-width": "1px",
+    "--ifm-table-border-color": "var(--ifm-color-emphasis-300)",
+    "--ifm-table-head-background": "inherit",
+    "--ifm-table-head-color": "inherit",
+    "--ifm-table-head-font-weight": "var(--ifm-font-weight-bold)",
+    "--ifm-table-cell-color": "inherit",
+    "--ifm-link-color": "gold",
+    "--ifm-link-decoration": "underline",
+    "--ifm-link-hover-color": "#ffbf00",
+    "--ifm-link-hover-decoration": "underline",
+    "--ifm-paragraph-margin-bottom": "var(--ifm-leading)",
+    "--ifm-blockquote-font-size": "var(--ifm-font-size-base)",
+    "--ifm-blockquote-border-left-width": "2px",
+    "--ifm-blockquote-padding-horizontal": "var(--ifm-spacing-horizontal)",
+    "--ifm-blockquote-padding-vertical": "0",
+    "--ifm-blockquote-shadow": "none",
+    "--ifm-blockquote-color": "var(--ifm-color-emphasis-800)",
+    "--ifm-blockquote-border-color": "var(--ifm-color-emphasis-300)",
+    "--ifm-hr-background-color": "var(--ifm-color-emphasis-500)",
+    "--ifm-hr-height": "1px",
+    "--ifm-hr-margin-vertical": "1.5rem",
+    "--ifm-scrollbar-size": "7px",
+    "--ifm-scrollbar-track-background-color": "#444",
+    "--ifm-scrollbar-thumb-background-color": "#686868",
+    "--ifm-scrollbar-thumb-hover-background-color": "#7a7a7a",
+    "--ifm-alert-background-color": "#ffd7000d",
+    "--ifm-alert-border-color": "#ffd70026",
+    "--ifm-alert-border-radius": "var(--ifm-global-radius)",
+    "--ifm-alert-border-width": "0px",
+    "--ifm-alert-border-left-width": "5px",
+    "--ifm-alert-color": "var(--ifm-font-color-base)",
+    "--ifm-alert-padding-horizontal": "var(--ifm-spacing-horizontal)",
+    "--ifm-alert-padding-vertical": "var(--ifm-spacing-vertical)",
+    "--ifm-alert-shadow": "var(--ifm-global-shadow-lw)",
+    "--ifm-avatar-intro-margin": "0.5rem",
+    "--ifm-avatar-intro-alignment": "center",
+    "--ifm-avatar-photo-size": "6rem",
+    "--ifm-badge-background-color": "var(--ifm-color-danger)",
+    "--ifm-badge-border-color": "var(--ifm-badge-background-color)",
+    "--ifm-badge-border-radius": "var(--ifm-global-radius)",
+    "--ifm-badge-border-width": "var(--ifm-global-border-width)",
+    "--ifm-badge-color": "var(--ifm-color-white)",
+    "--ifm-badge-padding-horizontal": "calc(var(--ifm-spacing-horizontal)*0.5)",
+    "--ifm-badge-padding-vertical": "calc(var(--ifm-spacing-vertical)*0.25)",
+    "--ifm-breadcrumb-border-radius": "1.5rem",
+    "--ifm-breadcrumb-spacing": "0.5rem",
+    "--ifm-breadcrumb-color-active": "var(--ifm-color-primary)",
+    "--ifm-breadcrumb-item-background-active": "var(--ifm-hover-overlay)",
+    "--ifm-breadcrumb-padding-horizontal": "0.8rem",
+    "--ifm-breadcrumb-padding-vertical": "0.4rem",
+    "--ifm-breadcrumb-size-multiplier": "0.8",
+    "--ifm-breadcrumb-separator": "url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" x=\"0px\" y=\"0px\" viewBox=\"0 0 256 256\"><g><g><polygon points=\"79.093,0 48.907,30.187 146.72,128 48.907,225.813 79.093,256 207.093,128\"/></g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g></svg>')",
+    "--ifm-breadcrumb-separator-filter": "invert(64%) sepia(11%) saturate(0%) hue-rotate(149deg) brightness(99%) contrast(95%)",
+    "--ifm-breadcrumb-separator-size": "0.5rem",
+    "--ifm-breadcrumb-separator-size-multiplier": "1.25",
+    "--ifm-button-background-color": "var(--ifm-color-danger-darker)",
+    "--ifm-button-border-color": "var(--ifm-color-danger-darker)",
+    "--ifm-button-border-width": "var(--ifm-global-border-width)",
+    "--ifm-button-font-weight": "var(--ifm-font-weight-bold)",
+    "--ifm-button-padding-horizontal": "1.5rem",
+    "--ifm-button-padding-vertical": "0.375rem",
+    "--ifm-button-size-multiplier": "1.35",
+    "--ifm-button-transition-duration": "var(--ifm-transition-fast)",
+    "--ifm-button-border-radius": "calc(var(--ifm-global-radius)*var(--ifm-button-size-multiplier))",
+    "--ifm-button-group-spacing": "2px",
+    "--ifm-card-background-color": "var(--ifm-background-surface-color)",
+    "--ifm-card-border-radius": "calc(var(--ifm-global-radius)*2)",
+    "--ifm-card-horizontal-spacing": "var(--ifm-global-spacing)",
+    "--ifm-card-vertical-spacing": "var(--ifm-global-spacing)",
+    "--ifm-toc-border-color": "#ffd70014",
+    "--ifm-toc-link-color": "var(--ifm-color-content-secondary)",
+    "--ifm-toc-padding-vertical": "0.5rem",
+    "--ifm-toc-padding-horizontal": "0.5rem",
+    "--ifm-dropdown-background-color": "var(--ifm-background-surface-color)",
+    "--ifm-dropdown-font-weight": "var(--ifm-font-weight-semibold)",
+    "--ifm-dropdown-link-color": "var(--ifm-link-color)",
+    "--ifm-dropdown-hover-background-color": "var(--ifm-hover-overlay)",
+    "--ifm-footer-background-color": "#050509",
+    "--ifm-footer-color": "var(--ifm-footer-link-color)",
+    "--ifm-footer-link-color": "var(--ifm-color-secondary)",
+    "--ifm-footer-link-hover-color": "var(--ifm-color-primary)",
+    "--ifm-footer-link-horizontal-spacing": "0.5rem",
+    "--ifm-footer-padding-horizontal": "calc(var(--ifm-spacing-horizontal)*2)",
+    "--ifm-footer-padding-vertical": "calc(var(--ifm-spacing-vertical)*2)",
+    "--ifm-footer-title-color": "var(--ifm-color-white)",
+    "--ifm-footer-logo-max-width": "min(30rem,90vw)",
+    "--ifm-hero-background-color": "#303846",
+    "--ifm-hero-text-color": "var(--ifm-color-white)",
+    "--ifm-menu-color": "var(--ifm-color-gray-300)",
+    "--ifm-menu-color-active": "var(--ifm-color-white)",
+    "--ifm-menu-color-background-active": "#ffffff0d",
+    "--ifm-menu-color-background-hover": "var(--ifm-hover-overlay)",
+    "--ifm-menu-link-padding-horizontal": "0.75rem",
+    "--ifm-menu-link-padding-vertical": "0.375rem",
+    "--ifm-menu-link-sublist-icon": "url('data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16px\" height=\"16px\" viewBox=\"0 0 24 24\"><path fill=\"rgba(0,0,0,0.5)\" d=\"M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z\"></path></svg>')",
+    "--ifm-menu-link-sublist-icon-filter": "invert(100%) sepia(94%) saturate(17%) hue-rotate(223deg) brightness(104%) contrast(98%)",
+    "--ifm-navbar-background-color": "#07070dee",
+    "--ifm-navbar-height": "3.75rem",
+    "--ifm-navbar-item-padding-horizontal": "0.75rem",
+    "--ifm-navbar-item-padding-vertical": "0.25rem",
+    "--ifm-navbar-link-color": "var(--ifm-color-gray-100)",
+    "--ifm-navbar-link-active-color": "var(--ifm-link-color)",
+    "--ifm-navbar-padding-horizontal": "var(--ifm-spacing-horizontal)",
+    "--ifm-navbar-padding-vertical": "calc(var(--ifm-spacing-vertical)*0.5)",
+    "--ifm-navbar-shadow": "var(--ifm-global-shadow-lw)",
+    "--ifm-navbar-search-input-background-color": "#ffffff1a",
+    "--ifm-navbar-search-input-color": "var(--ifm-color-emphasis-500)",
+    "--ifm-navbar-search-input-placeholder-color": "#ffffff80",
+    "--ifm-navbar-search-input-icon": "url('data:image/svg+xml;utf8,<svg fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" height=\"16px\" width=\"16px\"><path d=\"M6.02945,10.20327a4.17382,4.17382,0,1,1,4.17382-4.17382A4.15609,4.15609,0,0,1,6.02945,10.20327Zm9.69195,4.2199L10.8989,9.59979A5.88021,5.88021,0,0,0,12.058,6.02856,6.00467,6.00467,0,1,0,9.59979,10.8989l4.82338,4.82338a.89729.89729,0,0,0,1.29912,0,.89749.89749,0,0,0-.00087-1.29909Z\" /></svg>')",
+    "--ifm-navbar-sidebar-width": "83vw",
+    "--ifm-pagination-border-radius": "var(--ifm-global-radius)",
+    "--ifm-pagination-color-active": "var(--ifm-color-primary)",
+    "--ifm-pagination-font-size": "1.2rem",
+    "--ifm-pagination-item-active-background": "var(--ifm-hover-overlay)",
+    "--ifm-pagination-page-spacing": "0.2em",
+    "--ifm-pagination-padding-horizontal": "1.2rem",
+    "--ifm-pagination-padding-vertical": "0.3rem",
+    "--ifm-pagination-nav-border-radius": "var(--ifm-global-radius)",
+    "--ifm-pagination-nav-color-hover": "var(--ifm-color-primary)",
+    "--ifm-pills-color-active": "var(--ifm-color-primary)",
+    "--ifm-pills-color-background-active": "var(--ifm-hover-overlay)",
+    "--ifm-pills-spacing": "0.125rem",
+    "--ifm-tabs-color": "var(--ifm-alert-foreground-color)",
+    "--ifm-tabs-color-active": "var(--ifm-alert-foreground-color)",
+    "--ifm-tabs-color-active-border": "var(--ifm-alert-border-color)",
+    "--ifm-tabs-padding-horizontal": "1rem",
+    "--ifm-tabs-padding-vertical": "1rem",
+    "--ifm-col-width": "100%",
+    "--ifm-h1-vertical-rhythm-top": "3",
+    "--ifm-h2-vertical-rhythm-top": "2",
+    "--ifm-h3-vertical-rhythm-top": "1.5",
+    "--ifm-heading-vertical-rhythm-top": "1.25",
+    "--ifm-h1-vertical-rhythm-bottom": "1.25",
+    "--ifm-heading-vertical-rhythm-bottom": "1",
+    "--ifm-alert-background-color-highlight": "#fa383e26",
+    "--ifm-alert-foreground-color": "var(--ifm-color-danger-contrast-foreground)",
+    "--docusaurus-progress-bar-color": "var(--ifm-color-primary)",
+    "--ifm-code-font-size": "90%",
+    "--docusaurus-tag-list-border": "var(--ifm-link-color)",
+    "--docusaurus-announcement-bar-height": "auto",
+    "--docusaurus-collapse-button-bg": "#ffffff0d",
+    "--docusaurus-collapse-button-bg-hover": "#ffffff1a",
+    "--doc-sidebar-width": "300px",
+    "--doc-sidebar-hidden-width": "30px",
+    "--ifm-hr-border-color": "#ffd70014",
+    "--docusaurus-highlighted-code-line-bg": "#646464",
+    "--docusaurus-details-summary-arrow-size": "0.38rem",
+    "--docusaurus-details-transition": "transform var(--ifm-transition-fast) ease",
+    "--docusaurus-details-decoration-color": "var(--ifm-alert-border-color)",
+    "--ask-ai-primary": "var(--ifm-color-primary)",
+    "--ask-ai-primary-hover": "var(--ifm-color-primary-light)",
+    "--ask-ai-foreground": "var(--ifm-color-content)",
+    "--ask-ai-border": "var(--ifm-color-emphasis-300)",
+    "--ask-ai-error": "var(--ifm-color-danger)",
+    "--ask-ai-button-bg": "var(--ifm-color-emphasis-200)",
+    "--ask-ai-background": "var(--search-local-modal-background,var(--ifm-background-color))",
+    "--ask-ai-muted": "var(--search-local-muted-color,var(--ifm-color-secondary-darkest))"
+  },
+  "fonts": [
+    {
+      "v": "\"DM Sans\", -apple-system, \"system-ui\", sans-serif",
+      "n": 671
+    },
+    {
+      "v": "\"DM Sans\", sans-serif",
+      "n": 549
+    },
+    {
+      "v": "\"JetBrains Mono\", monospace",
+      "n": 316
+    },
+    {
+      "v": "Inter, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "n": 170
+    },
+    {
+      "v": "Arial",
+      "n": 4
+    },
+    {
+      "v": "\"JetBrains Mono\", \"Fira Code\", \"Cascadia Code\", monospace",
+      "n": 2
+    }
+  ],
+  "textColors": [
+    {
+      "v": "rgb(82, 88, 96)",
+      "n": 623
+    },
+    {
+      "v": "rgb(28, 30, 33)",
+      "n": 560
+    },
+    {
+      "v": "rgba(255, 215, 0, 0.3)",
+      "n": 177
+    },
+    {
+      "v": "rgba(96, 165, 250, 0.8)",
+      "n": 162
+    },
+    {
+      "v": "rgb(74, 222, 128)",
+      "n": 61
+    },
+    {
+      "v": "rgba(255, 215, 0, 0.7)",
+      "n": 60
+    },
+    {
+      "v": "rgb(154, 150, 142)",
+      "n": 23
+    },
+    {
+      "v": "rgb(235, 237, 240)",
+      "n": 21
+    },
+    {
+      "v": "rgb(255, 215, 0)",
+      "n": 6
+    },
+    {
+      "v": "rgb(0, 0, 0)",
+      "n": 3
+    },
+    {
+      "v": "rgb(255, 255, 255)",
+      "n": 3
+    },
+    {
+      "v": "rgb(190, 195, 201)",
+      "n": 2
+    },
+    {
+      "v": "rgba(255, 215, 0, 0.35)",
+      "n": 2
+    },
+    {
+      "v": "rgb(139, 101, 8)",
+      "n": 1
+    },
+    {
+      "v": "rgb(122, 88, 0)",
+      "n": 1
+    },
+    {
+      "v": "rgb(68, 73, 80)",
+      "n": 1
+    }
+  ],
+  "bgColors": [
+    {
+      "v": "rgba(96, 165, 250, 0.06)",
+      "n": 162
+    },
+    {
+      "v": "rgba(255, 215, 0, 0.04)",
+      "n": 61
+    },
+    {
+      "v": "rgb(74, 222, 128)",
+      "n": 60
+    },
+    {
+      "v": "rgba(74, 222, 128, 0.08)",
+      "n": 60
+    },
+    {
+      "v": "rgba(255, 255, 255, 0.05)",
+      "n": 12
+    },
+    {
+      "v": "rgb(255, 255, 255)",
+      "n": 3
+    },
+    {
+      "v": "rgb(235, 237, 240)",
+      "n": 3
+    },
+    {
+      "v": "rgba(0, 0, 0, 0.05)",
+      "n": 1
+    },
+    {
+      "v": "rgba(0, 0, 0, 0.6)",
+      "n": 1
+    },
+    {
+      "v": "rgba(15, 15, 24, 0.6)",
+      "n": 1
+    },
+    {
+      "v": "rgba(255, 215, 0, 0.06)",
+      "n": 1
+    },
+    {
+      "v": "rgba(255, 255, 255, 0.08)",
+      "n": 1
+    },
+    {
+      "v": "rgb(239, 239, 239)",
+      "n": 1
+    },
+    {
+      "v": "rgba(255, 215, 0, 0.08)",
+      "n": 1
+    },
+    {
+      "v": "rgb(48, 56, 70)",
+      "n": 1
+    }
+  ],
+  "typeScale": [
+    {
+      "v": "button:13.12px/normal w400 lsnormal",
+      "n": 178
+    },
+    {
+      "v": "span:14.4px/normal w400 lsnormal",
+      "n": 178
+    },
+    {
+      "v": "span:13.12px/normal w400 lsnormal",
+      "n": 178
+    },
+    {
+      "v": "span:10.88px/normal w400 lsnormal",
+      "n": 178
+    },
+    {
+      "v": "span:10.56px/17.424px w400 lsnormal",
+      "n": 162
+    },
+    {
+      "v": "span:18.4px/18.4px w400 lsnormal",
+      "n": 60
+    },
+    {
+      "v": "h3:14.72px/19.136px w600 lsnormal",
+      "n": 60
+    },
+    {
+      "v": "span:9.92px/16.368px w500 lsnormal",
+      "n": 60
+    },
+    {
+      "v": "p:13.12px/20.336px w400 lsnormal",
+      "n": 60
+    },
+    {
+      "v": "button:10.56px/normal w400 lsnormal",
+      "n": 60
+    },
+    {
+      "v": "button:12.8px/normal w500 lsnormal",
+      "n": 13
+    },
+    {
+      "v": "span:10.88px/normal w500 lsnormal",
+      "n": 13
+    },
+    {
+      "v": "li:16px/26.4px w400 lsnormal",
+      "n": 10
+    },
+    {
+      "v": "a:16px/32px w400 lsnormal",
+      "n": 10
+    },
+    {
+      "v": "a:16px/26.4px w500 lsnormal",
+      "n": 7
+    },
+    {
+      "v": "span:25.6px/25.6px w700 lsnormal",
+      "n": 4
+    },
+    {
+      "v": "span:11.52px/19.008px w400 ls0.6912px",
+      "n": 4
+    },
+    {
+      "v": "a:16px/26.4px w400 lsnormal",
+      "n": 3
+    },
+    {
+      "v": "button:13.3333px/normal w400 lsnormal",
+      "n": 3
+    },
+    {
+      "v": "li:16px/26.4px w500 lsnormal",
+      "n": 2
+    },
+    {
+      "v": "a:14px/23.1px w500 lsnormal",
+      "n": 2
+    },
+    {
+      "v": "p:12px/19.8px w400 ls1.8px",
+      "n": 1
+    },
+    {
+      "v": "h1:48px/52.8px w700 ls-1.92px",
+      "n": 1
+    },
+    {
+      "v": "p:16.8px/25.2px w400 lsnormal",
+      "n": 1
+    },
+    {
+      "v": "p:13.6px/20.4px w400 lsnormal",
+      "n": 1
+    },
+    {
+      "v": "span:13.6px/20.4px w400 lsnormal",
+      "n": 1
+    },
+    {
+      "v": "h2:11.52px/14.4px w600 ls1.152px",
+      "n": 1
+    },
+    {
+      "v": "button:13.6px/normal w500 lsnormal",
+      "n": 1
+    }
+  ],
+  "weights": [
+    {
+      "v": "400",
+      "n": 1531
+    },
+    {
+      "v": "500",
+      "n": 110
+    },
+    {
+      "v": "600",
+      "n": 62
+    },
+    {
+      "v": "700",
+      "n": 9
+    }
+  ],
+  "radii": [
+    {
+      "v": "3px",
+      "n": 222
+    },
+    {
+      "v": "6px",
+      "n": 178
+    },
+    {
+      "v": "4px",
+      "n": 62
+    },
+    {
+      "v": "10px",
+      "n": 61
+    },
+    {
+      "v": "8px",
+      "n": 14
+    },
+    {
+      "v": "20px",
+      "n": 13
+    },
+    {
+      "v": "50%",
+      "n": 5
+    },
+    {
+      "v": "3.2px",
+      "n": 2
+    },
+    {
+      "v": "6.4px",
+      "n": 1
+    },
+    {
+      "v": "32px",
+      "n": 1
+    }
+  ],
+  "shadows": [
+    {
+      "v": "rgb(190, 195, 201) 0px -1px 0px 0px inset",
+      "n": 2
+    },
+    {
+      "v": "rgba(0, 0, 0, 0.1) 0px 1px 2px 0px",
+      "n": 1
+    },
+    {
+      "v": "rgba(0, 0, 0, 0.2) 0px 5px 40px 0px",
+      "n": 1
+    }
+  ],
+  "transitions": [
+    {
+      "v": "all",
+      "n": 1314
+    },
+    {
+      "v": "0.15s",
+      "n": 238
+    },
+    {
+      "v": "border-color 0.2s, box-shadow 0.2s, transform 0.2s",
+      "n": 60
+    },
+    {
+      "v": "opacity 0.2s",
+      "n": 60
+    },
+    {
+      "v": "0.2s",
+      "n": 14
+    },
+    {
+      "v": "color 0.2s cubic-bezier(0.08, 0.52, 0.52, 1)",
+      "n": 11
+    },
+    {
+      "v": "color 0.2s",
+      "n": 11
+    },
+    {
+      "v": "opacity 0.2s cubic-bezier(0.08, 0.52, 0.52, 1), transform 0.2s cubic-bezier(0.08, 0.52, 0.52, 1), visibility 0.2s cubic-bezier(0.08, 0.52, 0.52, 1)",
+      "n": 1
+    },
+    {
+      "v": "background 0.2s",
+      "n": 1
+    },
+    {
+      "v": "opacity 0.2s ease-in-out, visibility 0.2s ease-in-out",
+      "n": 1
+    },
+    {
+      "v": "border-color 0.2s, box-shadow 0.2s",
+      "n": 1
+    }
+  ],
+  "keyframes": [
+    "a",
+    "b",
+    "c"
+  ],
+  "loadedFonts": [
+    "Inter 300 normal",
+    "Inter 400 normal",
+    "Inter 500 normal",
+    "Inter 600 normal",
+    "Inter 700 normal",
+    "JetBrains Mono 400 normal",
+    "JetBrains Mono 500 normal",
+    "DM Sans 400 normal",
+    "DM Sans 500 normal",
+    "DM Sans 600 normal",
+    "DM Sans 700 normal"
+  ],
+  "canvasCount": 0,
+  "videoCount": 0,
+  "svgCount": 18,
+  "webglHint": false,
+  "headings": [
+    "H1: Skills Hub",
+    "H2: Categories",
+    "H3: apple-notes",
+    "H3: apple-reminders",
+    "H3: findmy",
+    "H3: imessage",
+    "H3: macos-computer-use",
+    "H3: claude-code",
+    "H3: codex",
+    "H3: hermes-agent",
+    "H3: opencode",
+    "H3: architecture-diagram",
+    "H3: ascii-art",
+    "H3: ascii-video",
+    "H3: baoyu-infographic",
+    "H3: claude-design",
+    "H3: comfyui",
+    "H3: design-md",
+    "H3: excalidraw",
+    "H3: humanizer",
+    "H3: manim-video",
+    "H3: p5js",
+    "H3: popular-web-designs",
+    "H3: pretext",
+    "H3: sketch",
+    "H3: songwriting-and-ai-music",
+    "H3: touchdesigner-mcp",
+    "H3: jupyter-live-kernel",
+    "H3: kanban-orchestrator",
+    "H3: kanban-worker"
+  ]
+}
