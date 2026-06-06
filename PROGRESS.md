@@ -41,6 +41,11 @@ Newest first. One entry per chapter / meaningful state change. Keep it skimmable
   atoms (Card / Divider / RefCode / CommandLine / Section / Nav / Footer); generated honest version
   stamp; voice-locked copy; placeholder hero + atoms showcase + release train. Build clean, 0 console
   errors. Screenshot: `docs/assets/v0.1-home.png`. Merged to `main`, tagged `v0.1`.
-- **NEXT:** `release/v0.2` (The Paper Pole) — define-by-negation hero, copyable install command,
-  duotone hero art-direction (hard anti-slop guardrails), feature triptych. Build in a new worktree
-  `../hermes-garden-v0.2` from `main`.
+- **DONE — v0.2 The Paper Pole** in `../hermes-garden-v0.2`: define-by-negation pixel hero, two
+  copyable install commands, a real SVG `feComponentTransfer` **duotone orb plate** (Plate 01) beside
+  an early **amber phosphor** terminal glimpse (Plate 02), Read·Compile·Ship feature triptych, big-stat
+  band (07/60+/06/v2), release train. Build clean, 0 console errors. `docs/assets/v0.2-home.png`.
+  Merged to `main`, tagged `v0.2`.
+- **NEXT:** `release/v0.3` (The Machine) — the signature: full amber phosphor terminal with
+  variable-speed typewriter, blinking block caret, dim timing annotations, focus+type interactivity,
+  animated arc/gradient-stroke border, full static transcript under reduced-motion.
