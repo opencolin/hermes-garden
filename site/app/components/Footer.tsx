@@ -1,5 +1,6 @@
 import { site } from "../lib/site";
 import { version } from "../lib/version";
+import { LiveStat } from "./LiveStat";
 
 // Footer: generated honest stamp + → social links + tagline + NODES label.
 export function Footer() {
@@ -34,7 +35,10 @@ export function Footer() {
       </div>
 
       <div className="wrap flex flex-wrap items-center justify-between gap-3 pb-10 eyebrow">
-        <span>Nodes</span>
+        <span className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          <span>Nodes</span>
+          <LiveStat />
+        </span>
         <span className="tabular-nums">
           {site.name} v{version.version} · {version.sha} · MIT License · {version.year}
         </span>
