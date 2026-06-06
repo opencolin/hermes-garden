@@ -1,8 +1,19 @@
 # Roadmap — Hermes Garden site (v0.1 → v2)
 
-Status: **DRAFT pending mode-council ratification.** Council output lands in `docs/plans/council/`
-and any changes are reflected back here. Each release gets a detailed plan in
-`docs/plans/releases/vX.md` before its worktree is built.
+Status: **RATIFIED v0.1 (2026-06-06) by the mode-council Chair.** Supersedes the draft below;
+canonical ratified roadmap lives in `docs/plans/council/RATIFIED-ROADMAP.md`. Each release gets a
+detailed plan in `docs/plans/releases/vX.md` before its worktree is built.
+
+> Council resolutions (full rationale in the ratified roadmap):
+> - **Q1 → SINGLE-PAGE** showcase + exactly two real routes (`/skills` catalog, `/docs` reader). No more.
+> - **Q2 → BLUE PAPER LEADS the frame; AMBER TERMINAL is the co-equal identity and the emotional
+>   climax — it MUST appear at the first fold break, not buried mid-scroll.** (Critic's amber-dominance
+>   evidence is honored as disproportionate visual weight + early reveal, staged as an act break.)
+> - **Q3 → SVG arc-map is the canonical instrument (v0.4).** WebGL globe is a perf-gated v2 stretch
+>   behind a hard budget (dynamic import, SSR SVG fallback, zero console errors, zero CLS, reduced-motion
+>   still); it is never a dependency.
+> - **Q4 → SUBSTITUTES ONLY** (free/OFL, self-hosted, swap-seam). The pixel face must be a genuine
+>   bitmap face that reads as PIXELS — NOT "Departure Mono". No unlicensed commercial faces.
 
 ## Principles (the bar)
 

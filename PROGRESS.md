@@ -23,4 +23,24 @@ Newest first. One entry per chapter / meaningful state change. Keep it skimmable
     psyche/fde live (used Tavily for their copy).
 - **Deliverables written:** `docs/brand/BRAND-AND-DESIGN-GUIDE.md` (v1) and `docs/brand/tokens.css` (v1).
 - **Handoff docs:** `PLAN.md`, this `PROGRESS.md`, `docs/plans/ROADMAP.md` (draft for council).
-- **NEXT:** run mode-council workflow → ratify roadmap → build v0.1 in worktree.
+- **Foundation committed** to `main` (196594b).
+- **IN FLIGHT (background):**
+  - `mode-council` workflow (task wfwwmqzby) — 5 PM personas + chair ratifying the roadmap.
+  - Next.js scaffold (task bh1qwxgw7) in worktree `../hermes-garden-v0.1` (branch `release/v0.1`).
+- **Cadence model:** the harness auto-resumes the orchestrator the instant each background task
+  completes (event-driven). This is used instead of fixed polling because polling harness-tracked
+  work is wasted; literal 30s ticks aren't possible anyway (wake-up floor is 60s). Timers
+  (`ScheduleWakeup`) are reserved for genuine idle waits on untracked external state (e.g. a Vercel
+  deploy), which is their intended use.
+- **DONE — council ratified** (workflow: 6 agents, 340k tok, 156s). `docs/plans/council/RATIFIED-ROADMAP.md`
+  written; ROADMAP + v0.1 plan updated. Decisions: single-page + `/skills` + `/docs`; blue frames /
+  amber terminal as an early climax; SVG arc-map canonical (WebGL = gated v2 stretch); free/OFL
+  substitutes with a true bitmap pixel face.
+- **DONE — v0.1 Foundation built** in `../hermes-garden-v0.1`: Next.js 16 + React 19 + Tailwind v4;
+  self-hosted OFL fonts (Pixelify/Tinos/JetBrains/Archivo/Inter/VT323); dual theme (paper + phosphor);
+  atoms (Card / Divider / RefCode / CommandLine / Section / Nav / Footer); generated honest version
+  stamp; voice-locked copy; placeholder hero + atoms showcase + release train. Build clean, 0 console
+  errors. Screenshot: `docs/assets/v0.1-home.png`. Merged to `main`, tagged `v0.1`.
+- **NEXT:** `release/v0.2` (The Paper Pole) — define-by-negation hero, copyable install command,
+  duotone hero art-direction (hard anti-slop guardrails), feature triptych. Build in a new worktree
+  `../hermes-garden-v0.2` from `main`.
