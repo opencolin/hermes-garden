@@ -7,6 +7,7 @@ import { CommandLine } from "./components/CommandLine";
 import { RefCode } from "./components/RefCode";
 import { DuotonePlate } from "./components/Duotone";
 import { Terminal } from "./components/Terminal";
+import { Dashboard } from "./components/Dashboard";
 import { roman } from "./lib/refcode";
 import { site } from "./lib/site";
 
@@ -14,13 +15,6 @@ const FEATURES: [string, string][] = [
   ["Reads The Taste", "Seven Nous properties studied; their tokens, motion, and voice extracted into a field guide — not screenshotted, decoded."],
   ["Compiles The Signatures", "Amber terminal, dashed rules, ref-codes, hard offset shadows, marching ants — each rebuilt as a real, reusable component."],
   ["Ships As An Instrument", "Live counters, hand-rolled charts, and a typing agent. Nothing glossy. Everything labeled, measured, and honest."],
-];
-
-const STATS: [string, string][] = [
-  ["07", "Properties studied"],
-  ["60+", "Design tokens"],
-  ["06", "Signature motions"],
-  ["v2", "Release target"],
 ];
 
 const RELEASES: [string, string][] = [
@@ -38,7 +32,7 @@ export default function Home() {
     <>
       <Nav />
       <main id="top" className="flex-1">
-        {/* —— hero: define-by-negation —— */}
+        {/* —— hero —— */}
         <section className="wrap pt-16 pb-12 md:pt-24 animate-rise">
           <div className="flex items-baseline justify-between gap-4">
             <span className="eyebrow">{site.kicker}</span>
@@ -59,7 +53,7 @@ export default function Home() {
           </div>
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 eyebrow">
             <span>Open Source • MIT</span>
-            <span>v0.3 — The Machine</span>
+            <span>v0.4 — Instruments</span>
             <span className="inline-flex items-center gap-1.5">
               <span className="pulse inline-block h-1.5 w-1.5 rounded-full bg-accent" /> Building in public
             </span>
@@ -68,14 +62,29 @@ export default function Home() {
 
         <Divider slug="machine" />
 
-        {/* —— the machine: the signature climax —— */}
+        {/* —— the machine —— */}
         <Section id="machine" eyebrow="See it in action" title="The machine" slug="machine">
           <p className="mt-4 max-w-2xl font-serif text-muted">
             An autonomous agent that lives on your server, remembers what it learns, and gets more
-            capable the longer it runs. This one is live — type into it: <span className="font-mono text-[13px]">help · skills · setup · whoami</span>.
+            capable the longer it runs. This one is live — type into it:{" "}
+            <span className="font-mono text-[13px]">help · skills · setup · whoami</span>.
           </p>
           <div className="mt-8">
             <Terminal />
+          </div>
+        </Section>
+
+        <Divider slug="instruments" />
+
+        {/* —— instruments / mission control —— */}
+        <Section id="instruments" eyebrow="Mission control" title="Instruments" slug="instruments">
+          <p className="mt-4 max-w-2xl font-serif text-muted">
+            Credibility is data density and motion discipline, not chrome. Counters land on their
+            targets; the loss curve draws once and holds; the globe maps live nodes. Built from DOM,
+            CSS, and SVG — no charting library.
+          </p>
+          <div className="mt-8">
+            <Dashboard />
           </div>
         </Section>
 
@@ -95,27 +104,17 @@ export default function Home() {
 
         <Divider slug="plate" />
 
-        {/* —— the other pole + stats —— */}
+        {/* —— the other pole —— */}
         <section className="wrap grid items-center gap-8 py-12 md:grid-cols-2">
           <DuotonePlate />
           <div>
             <span className="eyebrow">The paper pole</span>
-            <h2 className="mt-3 font-display text-3xl font-extrabold uppercase tracking-tight">
-              Blue frames it
-            </h2>
+            <h2 className="mt-3 font-display text-3xl font-extrabold uppercase tracking-tight">Blue frames it</h2>
             <p className="mt-4 max-w-md font-serif text-[15px] text-muted">
               The brand opens on deep-blue duotone — the 1970s-institute frame — then turns to the
-              amber machine. A real SVG <code className="font-mono text-[13px]">feComponentTransfer</code> duotone,
-              not a stock photo.
+              amber machine. A real SVG <code className="font-mono text-[13px]">feComponentTransfer</code>{" "}
+              duotone, not a stock photo.
             </p>
-            <div className="mt-8 grid grid-cols-2 gap-6">
-              {STATS.map(([n, label]) => (
-                <div key={label}>
-                  <div className="font-display text-4xl font-extrabold tabular-nums leading-none">{n}</div>
-                  <div className="mt-1.5 eyebrow">{label}</div>
-                </div>
-              ))}
-            </div>
           </div>
         </section>
 
@@ -128,7 +127,7 @@ export default function Home() {
               <li key={v} className="flex items-baseline gap-4 py-3 font-mono text-sm">
                 <span className="w-12 shrink-0 tabular-nums text-accent">{v}</span>
                 <span className="text-content">{t}</span>
-                {v === "v0.3" && <span className="ml-auto eyebrow text-accent">◂ you are here</span>}
+                {v === "v0.4" && <span className="ml-auto eyebrow text-accent">◂ you are here</span>}
               </li>
             ))}
           </ul>
