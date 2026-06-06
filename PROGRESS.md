@@ -70,5 +70,10 @@ Newest first. One entry per chapter / meaningful state change. Keep it skimmable
   reader in the Nous docs register: Inter + JetBrains + gold, sticky TOC, token code block, callout).
   Nav wired (Machine/Skills/Docs). Build clean (4 static routes), 0 errors. `docs/assets/v1.5-skills.png`
   + `v1.5-docs.png`. Merged to `main`, tagged `v1.5`.
-- **NEXT:** `release/v2.0` (Showpiece) — paper⇄phosphor theme toggle (persisted, no-flash), globe as
-  showpiece (SVG canonical per council; slow rotation), perf pass. Final release.
+- **DONE — v2.0 Showpiece** in `../hermes-garden-v2.0`: paper⇄phosphor **theme toggle** (persisted to
+  localStorage, no-flash inline script, `suppressHydrationWarning`) — the whole site flips to amber-on-
+  near-black; globe **radar sweep** (reduced-motion safe); labels finalized. Build clean (4 static
+  routes), 0 errors. `docs/assets/v2.0-phosphor.png`. Merged to `main`, tagged `v2.0`.
+- **✅ PROJECT COMPLETE.** Brand & Design Guide delivered; website shipped across all 7 releases
+  v0.1 → v2.0 (each in its own worktree, merged + tagged), ratified by the mode-council workflow.
+  Deploy is READY (`docs/DEPLOY.md`), awaiting owner go-ahead (publishing is outward-facing).
