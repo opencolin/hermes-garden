@@ -46,6 +46,10 @@ Newest first. One entry per chapter / meaningful state change. Keep it skimmable
   an early **amber phosphor** terminal glimpse (Plate 02), Read·Compile·Ship feature triptych, big-stat
   band (07/60+/06/v2), release train. Build clean, 0 console errors. `docs/assets/v0.2-home.png`.
   Merged to `main`, tagged `v0.2`.
-- **NEXT:** `release/v0.3` (The Machine) — the signature: full amber phosphor terminal with
-  variable-speed typewriter, blinking block caret, dim timing annotations, focus+type interactivity,
-  animated arc/gradient-stroke border, full static transcript under reduced-motion.
+- **DONE — v0.3 The Machine** in `../hermes-garden-v0.3`: interactive amber phosphor `Terminal`
+  (VT323), variable-speed typewriter + blinking block caret, dim right-aligned tool timings, animated
+  arc/gradient-stroke border, focus-and-type with canned responses (help/skills/setup/whoami/clear),
+  full transcript under reduced-motion. Verified live typing (`skills`, `whoami`). Build clean, 0
+  console errors. `docs/assets/v0.3-home.png` + `v0.3-terminal.png`. Merged to `main`, tagged `v0.3`.
+- **NEXT:** `release/v0.4` (Instruments) — animated `tabular-nums` counters (monotonic to target),
+  ≤2 hand-rolled SVG line charts (draw-in then hold), an SVG great-circle arc-map; all reduced-motion safe.
