@@ -53,7 +53,7 @@ export default function Home() {
           </div>
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 eyebrow">
             <span>Open Source • MIT</span>
-            <span>v0.4 — Instruments</span>
+            <span>v1.0 — The Site</span>
             <span className="inline-flex items-center gap-1.5">
               <span className="pulse inline-block h-1.5 w-1.5 rounded-full bg-accent" /> Building in public
             </span>
@@ -127,7 +127,7 @@ export default function Home() {
               <li key={v} className="flex items-baseline gap-4 py-3 font-mono text-sm">
                 <span className="w-12 shrink-0 tabular-nums text-accent">{v}</span>
                 <span className="text-content">{t}</span>
-                {v === "v0.4" && <span className="ml-auto eyebrow text-accent">◂ you are here</span>}
+                {v === "v1.0" && <span className="ml-auto eyebrow text-accent">◂ you are here</span>}
               </li>
             ))}
           </ul>
