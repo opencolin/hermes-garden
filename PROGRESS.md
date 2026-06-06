@@ -51,5 +51,10 @@ Newest first. One entry per chapter / meaningful state change. Keep it skimmable
   arc/gradient-stroke border, focus-and-type with canned responses (help/skills/setup/whoami/clear),
   full transcript under reduced-motion. Verified live typing (`skills`, `whoami`). Build clean, 0
   console errors. `docs/assets/v0.3-home.png` + `v0.3-terminal.png`. Merged to `main`, tagged `v0.3`.
-- **NEXT:** `release/v0.4` (Instruments) — animated `tabular-nums` counters (monotonic to target),
-  ≤2 hand-rolled SVG line charts (draw-in then hold), an SVG great-circle arc-map; all reduced-motion safe.
+- **DONE — v0.4 Instruments** in `../hermes-garden-v0.4`: `Counter` (count-up to target, tabular-nums,
+  reduced-motion-instant), `Chart` (draw-in-then-hold SVG loss curve), `ArcMap` (orthographic globe
+  wireframe + great-circle arcs + pulsing nodes), composed into a `Dashboard` ("LIVE GLOBAL STATUS",
+  `[ SAMPLE DATA ]` stamp; tok/s · MB/s · % · loss + ARC/ARC-E/HSWAG/MMLU). Build clean, 0 errors.
+  `docs/assets/v0.4-instruments.png`. Merged to `main`, tagged `v0.4`.
+- **NEXT:** `release/v1.0` (The Site) — final composition pass, one genuinely-live number (GitHub API),
+  a11y sweep (contrast/focus/landmarks/labels), reduced-motion verification, then deploy to Vercel.
