@@ -56,5 +56,13 @@ Newest first. One entry per chapter / meaningful state change. Keep it skimmable
   wireframe + great-circle arcs + pulsing nodes), composed into a `Dashboard` ("LIVE GLOBAL STATUS",
   `[ SAMPLE DATA ]` stamp; tok/s · MB/s · % · loss + ARC/ARC-E/HSWAG/MMLU). Build clean, 0 errors.
   `docs/assets/v0.4-instruments.png`. Merged to `main`, tagged `v0.4`.
-- **NEXT:** `release/v1.0` (The Site) — final composition pass, one genuinely-live number (GitHub API),
-  a11y sweep (contrast/focus/landmarks/labels), reduced-motion verification, then deploy to Vercel.
+- **DONE — v1.0 The Site** in `../hermes-garden-v1.0`: composed single page (hero → machine →
+  instruments → features → duotone → roadmap); genuinely-live GitHub stat in footer
+  (PsycheFoundation/psyche ★831, real API); skip-to-content link; landmarks/labels/focus rings;
+  responsive (mobile/tablet/desktop verified). Build clean, 0 errors. `docs/assets/v1.0-full.png`
+  + `v1.0-mobile.png`. Merged to `main`, tagged `v1.0`. Deploy READY (`docs/DEPLOY.md`); public deploy
+  deferred to owner go-ahead (outward-facing).
+  - Caveat: CDP reduced-motion emulation is denied by the browse allowlist, so it wasn't auto-verified
+    in-browser; it is implemented via standard `matchMedia` (terminal dumps full transcript; counters/
+    charts/arcs render final state) + the global `prefers-reduced-motion` CSS kill-switch.
+- **NEXT:** `release/v1.5` (Depth) — `/skills` catalog route + `/docs` reader route; copy/voice polish.
