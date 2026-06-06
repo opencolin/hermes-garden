@@ -6,6 +6,7 @@ import { Card } from "./components/Card";
 import { CommandLine } from "./components/CommandLine";
 import { RefCode } from "./components/RefCode";
 import { DuotonePlate } from "./components/Duotone";
+import { Terminal } from "./components/Terminal";
 import { roman } from "./lib/refcode";
 import { site } from "./lib/site";
 
@@ -43,50 +44,40 @@ export default function Home() {
             <span className="eyebrow">{site.kicker}</span>
             <RefCode slug="hero" label={`EST · ${roman(2026)}`} />
           </div>
-
           <h1 className="mt-8 font-pixel uppercase leading-[0.95] text-[clamp(2.25rem,7vw,5rem)]">
             <span className="block text-muted">Not a landing page.</span>
             <span className="block text-muted">Not a template.</span>
             <span className="block">An instrument.</span>
           </h1>
-
           <p className="mt-7 max-w-2xl font-serif text-xl md:text-2xl">
             An independent homage to Nous Research, reverse-engineered from seven live properties
             and rebuilt from scratch as real components.
           </p>
-
           <div className="mt-8 grid max-w-xl gap-3">
             <CommandLine command="git clone https://github.com/NousResearch/hermes-garden" />
             <CommandLine command="cd hermes-garden/site && pnpm i && pnpm dev" />
           </div>
-
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 eyebrow">
             <span>Open Source • MIT</span>
-            <span>v0.2 — The Paper Pole</span>
+            <span>v0.3 — The Machine</span>
             <span className="inline-flex items-center gap-1.5">
               <span className="pulse inline-block h-1.5 w-1.5 rounded-full bg-accent" /> Building in public
             </span>
           </div>
         </section>
 
-        <Divider slug="plates" />
+        <Divider slug="machine" />
 
-        {/* —— first fold break: the two poles, side by side —— */}
-        <section className="wrap grid items-stretch gap-6 py-12 md:grid-cols-2">
-          <DuotonePlate />
-
-          {/* amber glimpsed early (council Q2); the full machine ships in v0.3 */}
-          <figure data-theme="phosphor" className="flex flex-col border-2 border-frame bg-surface p-6">
-            <span className="eyebrow">Plate 02 · Phosphor</span>
-            <pre className="mt-4 whitespace-pre-wrap font-terminal text-xl leading-snug text-content">
-              <span className="text-accent">❯</span> how did we fix the docker networking issue?{"\n"}
-              <span className="text-muted">session_search &quot;docker networking&quot;   1.4s</span>{"\n"}
-              Found it — custom overlay network, explicit aliases,{"\n"}
-              dns 8.8.8.8 as fallback.<span className="blink" aria-hidden>█</span>
-            </pre>
-            <figcaption className="mt-auto pt-5 eyebrow">The full machine → v0.3</figcaption>
-          </figure>
-        </section>
+        {/* —— the machine: the signature climax —— */}
+        <Section id="machine" eyebrow="See it in action" title="The machine" slug="machine">
+          <p className="mt-4 max-w-2xl font-serif text-muted">
+            An autonomous agent that lives on your server, remembers what it learns, and gets more
+            capable the longer it runs. This one is live — type into it: <span className="font-mono text-[13px]">help · skills · setup · whoami</span>.
+          </p>
+          <div className="mt-8">
+            <Terminal />
+          </div>
+        </Section>
 
         <Divider slug="features" />
 
@@ -102,28 +93,42 @@ export default function Home() {
           </div>
         </Section>
 
-        <Divider slug="stats" />
+        <Divider slug="plate" />
 
-        {/* —— big-stat band —— */}
-        <section className="wrap grid grid-cols-2 gap-8 py-12 md:grid-cols-4">
-          {STATS.map(([n, label]) => (
-            <div key={label}>
-              <div className="font-display text-5xl font-extrabold tabular-nums leading-none md:text-6xl">{n}</div>
-              <div className="mt-2 eyebrow">{label}</div>
+        {/* —— the other pole + stats —— */}
+        <section className="wrap grid items-center gap-8 py-12 md:grid-cols-2">
+          <DuotonePlate />
+          <div>
+            <span className="eyebrow">The paper pole</span>
+            <h2 className="mt-3 font-display text-3xl font-extrabold uppercase tracking-tight">
+              Blue frames it
+            </h2>
+            <p className="mt-4 max-w-md font-serif text-[15px] text-muted">
+              The brand opens on deep-blue duotone — the 1970s-institute frame — then turns to the
+              amber machine. A real SVG <code className="font-mono text-[13px]">feComponentTransfer</code> duotone,
+              not a stock photo.
+            </p>
+            <div className="mt-8 grid grid-cols-2 gap-6">
+              {STATS.map(([n, label]) => (
+                <div key={label}>
+                  <div className="font-display text-4xl font-extrabold tabular-nums leading-none">{n}</div>
+                  <div className="mt-1.5 eyebrow">{label}</div>
+                </div>
+              ))}
             </div>
-          ))}
+          </div>
         </section>
 
         <Divider slug="roadmap" />
 
-        {/* —— roadmap train —— */}
+        {/* —— roadmap —— */}
         <Section id="roadmap" eyebrow="Release train" title="The road to v2" slug="roadmap">
           <ul className="mt-8 divide-y divide-line border-y-2 border-line">
             {RELEASES.map(([v, t]) => (
               <li key={v} className="flex items-baseline gap-4 py-3 font-mono text-sm">
                 <span className="w-12 shrink-0 tabular-nums text-accent">{v}</span>
                 <span className="text-content">{t}</span>
-                {v === "v0.2" && <span className="ml-auto eyebrow text-accent">◂ you are here</span>}
+                {v === "v0.3" && <span className="ml-auto eyebrow text-accent">◂ you are here</span>}
               </li>
             ))}
           </ul>
