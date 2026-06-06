@@ -65,4 +65,10 @@ Newest first. One entry per chapter / meaningful state change. Keep it skimmable
   - Caveat: CDP reduced-motion emulation is denied by the browse allowlist, so it wasn't auto-verified
     in-browser; it is implemented via standard `matchMedia` (terminal dumps full transcript; counters/
     charts/arcs render final state) + the global `prefers-reduced-motion` CSS kill-switch.
-- **NEXT:** `release/v1.5` (Depth) — `/skills` catalog route + `/docs` reader route; copy/voice polish.
+- **DONE — v1.5 Depth** in `../hermes-garden-v1.5`: two real routes — `/skills` (Skills Hub catalog,
+  gold/blue/green semantic tags on hard-shadow cards, 12 real skill names) and `/docs` (Field Notes
+  reader in the Nous docs register: Inter + JetBrains + gold, sticky TOC, token code block, callout).
+  Nav wired (Machine/Skills/Docs). Build clean (4 static routes), 0 errors. `docs/assets/v1.5-skills.png`
+  + `v1.5-docs.png`. Merged to `main`, tagged `v1.5`.
+- **NEXT:** `release/v2.0` (Showpiece) — paper⇄phosphor theme toggle (persisted, no-flash), globe as
+  showpiece (SVG canonical per council; slow rotation), perf pass. Final release.
