@@ -1,6 +1,7 @@
 import { site } from "../lib/site";
+import { ThemeToggle } from "./ThemeToggle";
 
-// Sticky, mono, two-line wordmark + uppercase links + external ↗.
+// Sticky, mono, two-line wordmark + uppercase links + external ↗ + theme toggle.
 export function Nav() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-canvas/85 backdrop-blur-sm">
@@ -34,6 +35,7 @@ export function Nav() {
           >
             Source <span aria-hidden>↗</span>
           </a>
+          <ThemeToggle />
         </nav>
       </div>
     </header>

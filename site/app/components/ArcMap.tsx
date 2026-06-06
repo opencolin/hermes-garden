@@ -74,6 +74,18 @@ export function ArcMap({ className = "" }: { className?: string }) {
         <ellipse key={`me${i}`} cx={C} cy={C} rx={m.rx} ry={R} fill="none" stroke="var(--line)" strokeWidth="0.75" />
       ))}
 
+      {/* slow radar sweep — showpiece motion; stilled under reduced-motion */}
+      <line
+        x1={C}
+        y1={C}
+        x2={C}
+        y2={C - R}
+        stroke="var(--accent)"
+        strokeWidth="1"
+        opacity="0.4"
+        style={{ transformOrigin: `${C}px ${C}px`, animation: "spin-slow 9s linear infinite" }}
+      />
+
       {ARCS.map(([i, j], k) => (
         <path
           key={`arc${k}`}
