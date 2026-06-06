@@ -14,9 +14,9 @@ export const site = {
   tagline: "Taste, compiled.",
 
   nav: [
-    { label: "Work", href: "#atoms" },
-    { label: "Brand", href: "#brand" },
-    { label: "Roadmap", href: "#roadmap" },
+    { label: "Machine", href: "/#machine" },
+    { label: "Skills", href: "/skills" },
+    { label: "Docs", href: "/docs" },
   ],
 
   links: [
