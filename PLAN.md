@@ -52,11 +52,16 @@ and (2) a website that matches their style and genius — good enough to impress
 | v1.5 | Depth | Skills/catalog section + docs-style page + content polish |
 | v2.0 | Showpiece | WebGL globe/network (Psyche style), theme toggle (paper⇄phosphor), perf + Lighthouse pass, final polish |
 
-## 5. Current status (keep this fresh)
+## 5. Current status — ✅ COMPLETE (2026-06-06)
 
 - ✅ Research complete across all 7 URLs. Raw data in `docs/research/raw/`, screenshots in `docs/assets/`.
-- ✅ Brand & Design Guide + tokens written.
-- ⏳ NEXT: run the mode-council workflow to finalize the roadmap, then build v0.1 in a worktree.
+- ✅ Brand & Design Guide + tokens written (`docs/brand/`).
+- ✅ Mode-council workflow ratified the roadmap (`docs/plans/council/RATIFIED-ROADMAP.md`).
+- ✅ All 7 releases shipped in worktrees, merged to `main`, tagged: `v0.1 v0.2 v0.3 v0.4 v1.0 v1.5 v2.0`.
+- ✅ Site lives in `site/` (Next.js 16 + React 19 + Tailwind v4): single-page showcase + `/skills` + `/docs`,
+  amber↔paper theme toggle, interactive terminal, instruments dashboard, live GitHub stat, a11y + reduced-motion.
+- ⏳ Only open item: **public deploy** — ready (`docs/DEPLOY.md`), deferred to owner go-ahead (outward-facing).
+  Per-release detail in `PROGRESS.md`. Worktrees retained as release snapshots (prunable with `git worktree remove`).
 
 ## 6. Known gaps / risks
 
