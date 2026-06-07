@@ -60,7 +60,7 @@ and (2) a website that matches their style and genius — good enough to impress
 - ✅ All 7 releases shipped in worktrees, merged to `main`, tagged: `v0.1 v0.2 v0.3 v0.4 v1.0 v1.5 v2.0`.
 - ✅ Site lives in `site/` (Next.js 16 + React 19 + Tailwind v4): single-page showcase + `/skills` + `/docs`,
   amber↔paper theme toggle, interactive terminal, instruments dashboard, live GitHub stat, a11y + reduced-motion.
-- ⏳ Only open item: **public deploy** — ready (`docs/DEPLOY.md`), deferred to owner go-ahead (outward-facing).
+- ✅ **Deployed to production:** https://hermes-garden.vercel.app (verified live, 0 console errors).
   Per-release detail in `PROGRESS.md`. Worktrees retained as release snapshots (prunable with `git worktree remove`).
 
 ## 6. Known gaps / risks

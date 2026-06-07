@@ -22,6 +22,7 @@ Notes:
   a graceful `—` fallback, so rate limits never break the page.
 - Fonts are self-hosted OFL (no runtime third-party). Honors `prefers-reduced-motion` and is responsive.
 
-## Status
-Deploy is **ready**. Public deployment was intentionally left for the owner to trigger (publishing is
-an outward-facing action). Say the word and it ships.
+## Status — ✅ LIVE
+Deployed to **production**: **https://hermes-garden.vercel.app** (project `hermes-garden`, scope
+`dablclub`). Vercel build green (13s, 4 static routes); verified live in-browser — theme toggle +
+localStorage persistence, live GitHub stat, 0 console errors. Redeploy: `cd site && vercel --prod`.

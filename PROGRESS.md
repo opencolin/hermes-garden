@@ -2,6 +2,13 @@
 
 Newest first. One entry per chapter / meaningful state change. Keep it skimmable.
 
+## 2026-06-07
+
+- **DEPLOYED to production** ✅ — `vercel` (project `hermes-garden`, scope `dablclub`), aliased to
+  **https://hermes-garden.vercel.app**. Vercel build green (13s, 4 static routes). Verified live
+  in-browser: renders identically to local, theme toggle + localStorage persistence work, footer live
+  GitHub stat loads, 0 console errors. `docs/assets/PROD-live.png`. Redeploy: `cd site && vercel --prod`.
+
 ## 2026-06-06
 
 - **Setup & research kickoff.** `git init`, scaffolded `docs/{research,brand,plans,assets}`. Loaded
